@@ -194,3 +194,53 @@ button:hover {
   color: var(--muted);
   text-decoration: line-through;
 }
+
+/* Tablet: title on its own row, other fields below it */
+@media (max-width: 768px) {
+  .task-form {
+    grid-template-columns: 1fr 1fr auto;
+  }
+
+  .field:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Mobile: stack the form fields vertically */
+@media (max-width: 540px) {
+  .site-header {
+    padding: 24px 16px;
+  }
+
+  main {
+    padding: 16px;
+  }
+
+  .card {
+    padding: 16px;
+    margin-bottom: 16px;
+  }
+
+  .task-form {
+    grid-template-columns: 1fr;
+  }
+
+  .filters button {
+    flex: 1;
+    padding: 0 8px;
+  }
+
+  .task {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  /* Edit and Delete move below the task and share the full width */
+  .task-actions {
+    flex-basis: 100%;
+  }
+
+  .task-actions button {
+    flex: 1;
+  }
+}
