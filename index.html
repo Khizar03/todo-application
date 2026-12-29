@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>My Daily Tasks</h1>
+      <p>Plan your day and keep track of what is left to do.</p>
+    </header>
+
+    <main>
+      <!-- Form for adding a new task -->
+      <section class="card" aria-labelledby="add-heading">
+        <h2 id="add-heading">Add a new task</h2>
+        <form class="task-form">
+          <div class="field">
+            <label for="title">Task title</label>
+            <input type="text" id="title" name="title" placeholder="e.g. Read one chapter" required>
+          </div>
+          <div class="field">
+            <label for="due-date">Due date</label>
+            <input type="date" id="due-date" name="dueDate" required>
+          </div>
+          <div class="field">
+            <label for="priority">Priority</label>
+            <select id="priority" name="priority">
+              <option value="low">Low</option>
+              <option value="medium" selected>Medium</option>
+              <option value="high">High</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-add">Add Task</button>
+        </form>
+      </section>
+
+      <!-- Filter buttons and the list of tasks -->
+      <section class="card" aria-labelledby="list-heading">
+        <h2 id="list-heading">Your tasks</h2>
+        <div class="filters" role="group" aria-label="Filter tasks">
+          <button type="button" class="filter active" aria-pressed="true">All</button>
+          <button type="button" class="filter" aria-pressed="false">Active</button>
+          <button type="button" class="filter" aria-pressed="false">Completed</button>
+        </div>
+
+        <ul class="task-list">
+          <li class="task">
+            <input type="checkbox" id="task-1">
+            <div class="task-info">
+              <label class="task-title" for="task-1">Finish MERN hands-on exercise</label>
+              <p class="task-meta">
+                <span class="priority high">High</span>
+                <span>Due: <time datetime="2027-01-02">2 Jan 2027</time></span>
+              </p>
+            </div>
+            <div class="task-actions">
+              <button type="button" class="btn-edit" aria-label="Edit: Finish MERN hands-on exercise">Edit</button>
+              <button type="button" class="btn-delete" aria-label="Delete: Finish MERN hands-on exercise">Delete</button>
+            </div>
+          </li>
+
+          <li class="task">
+            <input type="checkbox" id="task-2">
+            <div class="task-info">
+              <label class="task-title" for="task-2">Buy groceries for the week</label>
+              <p class="task-meta">
+                <span class="priority medium">Medium</span>
+                <span>Due: <time datetime="2027-01-03">3 Jan 2027</time></span>
+              </p>
+            </div>
+            <div class="task-actions">
+              <button type="button" class="btn-edit" aria-label="Edit: Buy groceries for the week">Edit</button>
+              <button type="button" class="btn-delete" aria-label="Delete: Buy groceries for the week">Delete</button>
+            </div>
+          </li>
+
+          <li class="task completed">
+            <input type="checkbox" id="task-3" checked>
+            <div class="task-info">
+              <label class="task-title" for="task-3">Pay the electricity bill</label>
+              <p class="task-meta">
+                <span class="priority high">High</span>
+                <span>Due: <time datetime="2026-12-28">28 Dec 2026</time></span>
+              </p>
+            </div>
+            <div class="task-actions">
+              <button type="button" class="btn-edit" aria-label="Edit: Pay the electricity bill">Edit</button>
+              <button type="button" class="btn-delete" aria-label="Delete: Pay the electricity bill">Delete</button>
+            </div>
+          </li>
+
+          <li class="task">
+            <input type="checkbox" id="task-4">
+            <div class="task-info">
+              <label class="task-title" for="task-4">Revise Flexbox and Grid notes</label>
+              <p class="task-meta">
+                <span class="priority medium">Medium</span>
+                <span>Due: <time datetime="2027-01-05">5 Jan 2027</time></span>
+              </p>
+            </div>
+            <div class="task-actions">
+              <button type="button" class="btn-edit" aria-label="Edit: Revise Flexbox and Grid notes">Edit</button>
+              <button type="button" class="btn-delete" aria-label="Delete: Revise Flexbox and Grid notes">Delete</button>
+            </div>
+          </li>
+
+          <li class="task">
+            <input type="checkbox" id="task-5">
+            <div class="task-info">
+              <label class="task-title" for="task-5">Call the dentist for an appointment</label>
+              <p class="task-meta">
+                <span class="priority low">Low</span>
+                <span>Due: <time datetime="2027-01-07">7 Jan 2027</time></span>
+              </p>
+            </div>
+            <div class="task-actions">
+              <button type="button" class="btn-edit" aria-label="Edit: Call the dentist for an appointment">Edit</button>
+              <button type="button" class="btn-delete" aria-label="Delete: Call the dentist for an appointment">Delete</button>
+            </div>
+          </li>
+
+          <li class="task completed">
+            <input type="checkbox" id="task-6" checked>
+            <div class="task-info">
+              <label class="task-title" for="task-6">Clean and organize the study desk</label>
+              <p class="task-meta">
+                <span class="priority low">Low</span>
+                <span>Due: <time datetime="2026-12-27">27 Dec 2026</time></span>
+              </p>
+            </div>
+            <div class="task-actions">
+              <button type="button" class="btn-edit" aria-label="Edit: Clean and organize the study desk">Edit</button>
+              <button type="button" class="btn-delete" aria-label="Delete: Clean and organize the study desk">Delete</button>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>My Daily Tasks &copy; 2027</p>
+    </footer>
+  </body>
+</html>
